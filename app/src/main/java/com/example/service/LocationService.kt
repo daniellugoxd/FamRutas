@@ -7,7 +7,7 @@ import android.location.Location
 import android.os.Looper
 import android.util.Log
 import androidx.core.content.ContextCompat
-import com.example.R
+import com.aistudio.famruta.mvlzq.R
 import com.example.data.local.FamRutaDatabase
 import com.example.model.FirestoreRoute
 import com.google.android.gms.location.*

@@ -2,7 +2,7 @@ package com.example.data.repository
 
 import android.content.Context
 import android.util.Log
-import com.example.R
+import com.aistudio.famruta.mvlzq.R
 import com.example.model.FamilyMember
 import com.example.model.TrafficAlert
 import com.google.firebase.Firebase
