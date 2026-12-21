@@ -31,7 +31,7 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.credentials.CredentialManager
-import com.example.R
+import com.aistudio.famruta.mvlzq.R
 import com.example.auth.AuthManager
 import com.example.model.InAppNotification
 import com.example.model.NotificationType
